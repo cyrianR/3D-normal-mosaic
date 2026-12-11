@@ -1,0 +1,19 @@
+data/
+
+# IDE
+.vscode/
+
+# Matlab files
+*.asv
+*.m~
+*.autosave
+*.mat
+*.fig
+*.mexw64
+*.mexa64
+*.mexmaci64
+
+# Others
+*.log
+tmp/
+temp/
